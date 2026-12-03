@@ -5,7 +5,6 @@
 	Authors: Diego Romero-Hombrebueno Santos, Mario Sánchez Blanco, José Manuel Sierra Ramos, Daniel Gil Aguilar and Federico Peinado
 	Website: https://narratech.com/project/goap-npc/
  */
-
 #include "GOAPNPC.h"
 
 #define LOCTEXT_NAMESPACE "FGOAPNPCModule"
