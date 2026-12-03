@@ -1,6 +1,8 @@
-// Fill out your copyright notice in the Description page of Project Settings.
-
-
+/**
+	GOAP NPC: Goal-Oriented Action Planning for Non-Player Characters
+	Copyright © 2026 Seifeldin Elkasrawy
+	Part of a fork of GOAP NPC by Narratech Laboratories, released under the MIT License (see LICENSE).
+ */
 #include "GOAPKeyDoor.h"
 
 // Sets default values
