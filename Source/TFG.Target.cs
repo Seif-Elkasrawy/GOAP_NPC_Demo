@@ -5,11 +5,11 @@ using System.Collections.Generic;
 
 public class TFGTarget : TargetRules
 {
-	public TFGTarget(TargetInfo Target) : base(Target)
-	{
-		Type = TargetType.Game;
-		DefaultBuildSettings = BuildSettingsVersion.V2;
-		ExtraModuleNames.Add("TFG");
-		bOverrideBuildEnvironment = true;
-	}
+    public TFGTarget(TargetInfo Target) : base(Target)
+    {
+        Type = TargetType.Game;
+        DefaultBuildSettings = BuildSettingsVersion.V6;
+        IncludeOrderVersion = EngineIncludeOrderVersion.Latest;
+        ExtraModuleNames.Add("TFG");
+    }
 }

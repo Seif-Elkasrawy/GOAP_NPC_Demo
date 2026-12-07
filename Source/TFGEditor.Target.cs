@@ -5,11 +5,11 @@ using System.Collections.Generic;
 
 public class TFGEditorTarget : TargetRules
 {
-	public TFGEditorTarget(TargetInfo Target) : base(Target)
-	{
-		Type = TargetType.Editor;
-		DefaultBuildSettings = BuildSettingsVersion.V2;
-		ExtraModuleNames.Add("TFG");
-		bOverrideBuildEnvironment = true;
-	}
+    public TFGEditorTarget(TargetInfo Target) : base(Target)
+    {
+        Type = TargetType.Editor;
+        DefaultBuildSettings = BuildSettingsVersion.V6;
+        IncludeOrderVersion = EngineIncludeOrderVersion.Latest;
+        ExtraModuleNames.Add("TFG");
+    }
 }
